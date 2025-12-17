@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bride Home | YourMatrimony</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background: #f8f8f8;
+            color: #333;
+        }
+        /* Header */
+        header {
+            background: #b71c1c;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            padding: 20px;
+        }
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+        .hero button {
+            padding: 12px 28px;
+            background: #e53935;
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        /* Search Section */
+        .search-box {
+            background: #fff;
+            padding: 30px;
+            width: 85%;
+            margin: -50px auto 50px;
+            border-radius: 6px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .search-box select,
+        .search-box button {
+            padding: 10px;
+            font-size: 14px;
+        }
+        .search-box button {
+            background: #b71c1c;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        /* Profiles */
+        .profiles {
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .profiles h2 {
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .profile-card {
+            background: #fff;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        .profile-card img {
+            width: 100%;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        .profile-card h3 {
+            color: #b71c1c;
+            margin-bottom: 5px;
+        }
+        .profile-card p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .profile-card button {
+            padding: 8px 15px;
+            background: #e53935;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        /* Footer */
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 25px 40px;
+            text-align: center;
+        }
+        footer a {
+            color: #ff8a80;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>YourMatrimony</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#">Matches</a>
+        <a href="#">Search</a>
+        <a href="#">Profile</a>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Find Your Perfect Groom</h2>
+        <p>Thousands of verified profiles waiting for you</p>
+        <button>View Matches</button>
+    </div>
+</section>
+
+<section class="search-box">
+    <select>
+        <option>Age</option>
+        <option>25-30</option>
+        <option>31-35</option>
+    </select>
+    <select>
+        <option>Religion</option>
+        <option>Hindu</option>
+        <option>Muslim</option>
+        <option>Christian</option>
+    </select>
+    <select>
+        <option>City</option>
+        <option>Mumbai</option>
+        <option>Pune</option>
+        <option>Delhi</option>
+    </select>
+    <button>Search Groom</button>
+</section>
+
+<section class="profiles">
+    <h2>Recommended Grooms</h2>
+    <div class="profile-grid">
+        <div class="profile-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <h3>Rahul, 30</h3>
+            <p>MBA, Software Engineer<br>Mumbai</p>
+            <button>View Profile</button>
+        </div>
+        <div class="profile-card">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg">
+            <h3>Amit, 32</h3>
+            <p>CA, Finance Manager<br>Pune</p>
+            <button>View Profile</button>
+        </div>
+        <div class="profile-card">
+            <img src="https://randomuser.me/api/portraits/men/52.jpg">
+            <h3>Rohit, 28</h3>
+            <p>Doctor, MBBS<br>Delhi</p>
+            <button>View Profile</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 YourMatrimony. All Rights Reserved.</p>
+    <p>
+        <a href="#">Privacy Policy</a> |
+        <a href="#">Terms</a> |
+        <a href="#">Contact</a>
+    </p>
+</footer>
+
+</body>
+</html>

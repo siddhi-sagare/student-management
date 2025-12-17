@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        Display Student Details Here
+    </h1>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Standard</th>
+            <th>Phone</th>
+            <th>Address</th>
+        </tr>
+    
+ 
+    {% for student in students %}
+        <tr>
+            <td>{{student.id}}</td>
+            <td>{{student.name}}</td>
+            <td>{{student.age}}</td>
+            <td>{{student.std}}</td>
+            <td>{{student.phone}}</td>
+            <td>{{student.address}}</td>
+            <td><a href="{% url 'update' student.id %}">Edit</a></td>
+            <td><a href="{% url 'delete' student.id %}">Delete</a></td>
+        </tr>
+    {% endfor %}
+    </table>
+    <a href="{% url 'create' %}">Add new Student</a>
+</body>
+</html>

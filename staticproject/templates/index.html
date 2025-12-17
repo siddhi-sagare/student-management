@@ -1,0 +1,15 @@
+{% load static %}
+
+<!Doctype html>
+<html>
+    <head>
+        <title>Static Files in Django</title>
+        <link rel="stylesheet" type="text/css" href="{% static 'css/bootstrap.css' %}">
+        <script type="text/javascript" src="{% static 'js/bootstrap.js' %}"></script>
+    </head>
+    <body>
+        <h1>Welcome to Django Static Files Example</h1>
+        <button type="button" class="btn btn-primary btn-lg" onclick="home()">Click Me</button><br><br>
+        <img src="{% static 'images/img.jpg' %}" alt="My Image">
+    </body>
+</html>

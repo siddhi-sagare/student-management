@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | YourMatrimony</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background: #f8f8f8;
+            color: #333;
+        }
+        /* Header */
+        header {
+            background: #b71c1c;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        /* Register Section */
+        .register-container {
+            min-height: calc(100vh - 140px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        .register-box {
+            background: #fff;
+            width: 100%;
+            max-width: 450px;
+            padding: 30px;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .register-box h2 {
+            text-align: center;
+            color: #b71c1c;
+            margin-bottom: 25px;
+        }
+        .register-box label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+        .register-box input,
+        .register-box select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .register-box button {
+            width: 100%;
+            padding: 12px;
+            background: #e53935;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .register-box button:hover {
+            background: #c62828;
+        }
+        .register-box p {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .register-box a {
+            color: #b71c1c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        /* Footer */
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 20px 40px;
+            text-align: center;
+        }
+        footer a {
+            color: #ff8a80;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>YourMatrimony</h1>
+    <nav>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'login' %}">Login</a>
+    </nav>
+</header>
+
+<section class="register-container">
+    <div class="register-box">
+        <h2>Create Your Account</h2>
+        <form>
+            <label>Profile Created For</label>
+            <select required>
+                <option value="">Select</option>
+                <option>Self</option>
+                <option>Son</option>
+                <option>Daughter</option>
+                <option>Brother</option>
+                <option>Sister</option>
+            </select>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter mobile number" required>
+
+            <label>Gender</label>
+            <select required>
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <label>Create Password</label>
+            <input type="password" placeholder="Create password" required>
+
+            <button type="submit">Register Free</button>
+        </form>
+        <p>Already a member? <a href="{% url 'login' %}">Login Here</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 YourMatrimony. All Rights Reserved.</p>
+    <p>
+        <a href="#">Privacy Policy</a> |
+        <a href="#">Terms</a> |
+        <a href="#">Contact</a>
+    </p>
+</footer>
+
+</body>
+</html>
